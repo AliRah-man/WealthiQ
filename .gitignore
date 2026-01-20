@@ -1,0 +1,18 @@
+# Node modules for frontend
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# Next.js build files
+frontend/.next/
+
+# Python cache
+backend/__pycache__/
+
+# Python virtual environment
+venv/
+
+# General build folders
+dist/
+build/

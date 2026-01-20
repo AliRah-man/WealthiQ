@@ -1,0 +1,31 @@
+Investment Strategies Guide
+===========================
+
+WealthIQ supports multiple investment strategies tailored to different risk profiles and financial goals.
+
+Conservative Strategy (Low Risk):
+- Allocation: 70% Bonds, 20% Blue-chip Stocks, 10% Cash
+- Target Return: 4-6% annually
+- Best for: Retirees, risk-averse investors, short-term goals
+- Rebalancing: Quarterly
+
+Balanced Strategy (Medium Risk):
+- Allocation: 50% Stocks, 30% Bonds, 15% Real Estate, 5% Alternatives
+- Target Return: 7-10% annually
+- Best for: Mid-career professionals, medium-term goals (5-10 years)
+- Rebalancing: Semi-annually
+
+Aggressive Strategy (High Risk):
+- Allocation: 80% Stocks, 10% Crypto, 10% Emerging Markets
+- Target Return: 12-20% annually
+- Best for: Young investors, long-term goals (15+ years), high risk tolerance
+- Rebalancing: Annually
+
+Tax-Efficient Investing:
+WealthIQ automatically identifies tax-loss harvesting opportunities and suggests optimal asset placement across taxable and tax-advantaged accounts.
+
+Dollar Cost Averaging:
+Our platform supports automatic recurring investments to reduce the impact of market volatility. Users can set up weekly, bi-weekly, or monthly contributions.
+
+Dividend Reinvestment (DRIP):
+All dividend payments can be automatically reinvested to compound returns over time. This feature is available for both stocks and ETFs.

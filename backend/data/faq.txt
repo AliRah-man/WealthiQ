@@ -1,0 +1,26 @@
+Frequently Asked Questions (FAQ)
+================================
+
+Q: How do I connect my brokerage account?
+A: Navigate to Settings > Linked Accounts > Add Account. We support automatic syncing with major brokerages including Fidelity, Charles Schwab, TD Ameritrade, Robinhood, and Vanguard. We use Plaid for secure connections and never store your login credentials.
+
+Q: Is my financial data secure?
+A: Yes, absolutely. WealthIQ uses bank-level 256-bit AES encryption for all data at rest and in transit. We are SOC 2 Type II certified and undergo annual security audits. We never sell your data to third parties.
+
+Q: Can I track cryptocurrency?
+A: Yes, WealthIQ supports manual entry for all major cryptocurrencies. Automatic syncing is available for Coinbase, Kraken, and Binance accounts. Crypto assets are included in your overall portfolio analysis.
+
+Q: How are performance returns calculated?
+A: We use time-weighted returns (TWR) for performance calculations, which is the industry standard. This methodology accounts for deposits and withdrawals to give you an accurate picture of investment performance.
+
+Q: Can I share access with my financial advisor?
+A: Yes, Premium and Professional plans allow you to invite financial advisors with read-only or full access. Navigate to Settings > Collaboration to send an invitation.
+
+Q: What happens if I cancel my subscription?
+A: Your data remains accessible for 90 days after cancellation. After that, we archive your data securely. You can request a full data export at any time through Settings > Export Data.
+
+Q: Do you offer a mobile app?
+A: Yes, WealthIQ is available on iOS and Android. The mobile app includes all features available on the web platform with push notifications for alerts.
+
+Q: How do I contact support?
+A: Free users can email support@wealthiq.com. Premium users have access to live chat. Professional and Enterprise users have phone support and dedicated account managers.

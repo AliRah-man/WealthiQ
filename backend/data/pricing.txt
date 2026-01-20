@@ -1,0 +1,47 @@
+WealthIQ Pricing Plans
+======================
+
+WealthIQ offers flexible pricing to accommodate different user needs.
+
+Free Tier:
+- Portfolio tracking up to 5 accounts
+- Basic market data (15-minute delay)
+- Monthly performance reports
+- Community forum access
+- Email support (48-hour response)
+
+Premium Plan - $9.99/month:
+- Unlimited portfolio tracking
+- Real-time market data
+- Advanced analytics and charts
+- Tax optimization suggestions
+- Priority email support (24-hour response)
+- Goal tracking and projections
+- Export reports to PDF/Excel
+
+Professional Plan - $29.99/month:
+- Everything in Premium
+- API access for automation
+- Custom alerts and notifications
+- Advanced risk analytics
+- Portfolio stress testing
+- Dedicated account manager
+- Phone support during business hours
+
+Enterprise Plan - Custom Pricing:
+- Everything in Professional
+- White-label solutions
+- Custom integrations
+- SLA guarantees
+- On-premise deployment options
+- Dedicated support team
+- Training and onboarding
+
+All plans include:
+- Bank-level 256-bit encryption
+- Two-factor authentication
+- Daily data backups
+- 99.9% uptime guarantee
+
+Money-Back Guarantee:
+We offer a 30-day money-back guarantee for all paid plans. If you're not satisfied, contact support@wealthiq.com for a full refund.

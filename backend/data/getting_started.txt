@@ -1,0 +1,44 @@
+Getting Started with WealthIQ
+=============================
+
+Welcome to WealthIQ! This guide will help you set up your account and start tracking your investments.
+
+Step 1: Create Your Account
+- Visit https://wealthiq.com/signup
+- Enter your email and create a secure password
+- Verify your email address
+- Complete your profile with basic information
+
+Step 2: Set Your Financial Goals
+- Click "Add Goal" on your dashboard
+- Choose from preset goals: Retirement, Home Purchase, Education, Emergency Fund
+- Enter your target amount and timeline
+- WealthIQ will calculate required monthly savings
+
+Step 3: Link Your Accounts
+- Go to Settings > Linked Accounts
+- Click "Add Account"
+- Select your financial institution
+- Authenticate securely through Plaid
+- Your holdings will sync automatically within minutes
+
+Step 4: Review Your Portfolio
+- Access the Portfolio tab for a complete overview
+- View asset allocation breakdown by sector, geography, and asset class
+- Check your risk score and diversification metrics
+- Review historical performance charts
+
+Step 5: Set Up Alerts
+- Navigate to Settings > Notifications
+- Enable price alerts for specific securities
+- Set portfolio threshold alerts (e.g., notify when portfolio drops 5%)
+- Configure dividend and earnings calendar reminders
+
+Step 6: Explore Advanced Features
+- Use the "Analyze" feature for individual stock research
+- Try the "Rebalance" tool for optimizing allocations
+- Review the "Tax" section for tax-loss harvesting opportunities
+- Check "Insights" for AI-powered recommendations
+
+Need Help?
+If you have any questions, check our FAQ section or contact support. Premium users can access live chat for immediate assistance.
